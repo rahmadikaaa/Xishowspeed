@@ -1,0 +1,112 @@
+{
+    "pbtResults":  {
+
+                   },
+    "executionHistory":  {
+                             "**T-00 Confirm Class A decisions**":  [
+
+                                                                    ],
+                             "**T-01 Scaffold the ops application**":  [
+
+                                                                       ],
+                             "**T-02 Database layer and migration 001**":  [
+
+                                                                           ],
+                             "**T-03 Authentication, sessions, and permission policy**":  [
+
+                                                                                          ],
+                             "**T-04 API foundation and audit service**":  [
+
+                                                                           ],
+                             "**T-05 Team, project roles, and role assignments**":  [
+
+                                                                                    ],
+                             "**T-06 Workspace foundation: project, canon, guardrails, lint rules, drift**":  [
+
+                                                                                                              ],
+                             "**T-07 Decision log**":  [
+
+                                                       ],
+                             "**T-08 Claim register**":  [
+
+                                                         ],
+                             "**T-09 Content domain module (pure logic)**":  [
+
+                                                                             ],
+                             "**T-10 Content items, checks, and approval (migration 003)**":  [
+
+                                                                                              ],
+                             "**T-11 Asset registry**":  [
+
+                                                         ],
+                             "**T-12 Tasks and production steps**":  [
+
+                                                                     ],
+                             "**T-13 UI shell, Indonesian catalog, and login**":  [
+
+                                                                                  ],
+                             "**T-14 UI: command center, canon, decisions, claims, team**":  [
+
+                                                                                             ],
+                             "**T-15 UI: content board and detail, tasks, assets**":  [
+
+                                                                                      ],
+                             "**T-16 Seed data and bootstrap**":  [
+
+                                                                  ],
+                             "**T-17 Phase 1 integration tests**":  [
+
+                                                                    ],
+                             "**T-18 Publications: domain, migration 004, and API**":  [
+
+                                                                                       ],
+                             "**T-19 Cadence targets and accounts**":  [
+
+                                                                       ],
+                             "**T-20 Calendar, repurposing, and overdue**":  [
+
+                                                                             ],
+                             "**T-21 30-day roadmap template import**":  [
+
+                                                                         ],
+                             "**T-22 UI: calendar, publications, settings**":  [
+
+                                                                               ],
+                             "**T-23 Export and backup**":  [
+
+                                                            ],
+                             "**T-24 Security and access-control test pass**":  [
+
+                                                                                ],
+                             "**T-25 MVP acceptance and run guide**":  [
+
+                                                                       ],
+                             "**T-26 Interactions and escalation (migration 005)**":  [
+
+                                                                                      ],
+                             "**T-27 Reply drafts**":  [
+
+                                                       ],
+                             "**T-28 Reuse permissions and outreach**":  [
+
+                                                                         ],
+                             "**T-29 UI: community**":  [
+
+                                                        ],
+                             "**T-30 Phase 3 tests**":  [
+
+                                                        ],
+                             "**T-31 Metrics, baseline, and KPI targets (migration 006)**":  [
+
+                                                                                             ],
+                             "**T-32 KPI calculation and weekly report**":  [
+
+                                                                            ],
+                             "**T-33 UI: analytics**":  [
+
+                                                        ],
+                             "**T-34 Phase 4 tests and close-out**":  [
+
+                                                                      ]
+                         }
+}
