@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* System fonts only. No CDN, no external assets (NFR-DB-006.1). */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #111827;
+}
+:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}

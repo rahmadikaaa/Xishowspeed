@@ -1,0 +1,1141 @@
+{
+  "plan": {
+    "id": "plan-m1-dashboard",
+    "title": "M1 Agent Harness Dashboard: proposed schedule (estimates, not actuals)",
+    "provenance": "runtime",
+    "anchor": {
+      "kind": "relative"
+    },
+    "items": [
+      {
+        "id": "OP-M1",
+        "kind": "operation",
+        "title": "M1 Agent Harness Dashboard"
+      },
+      {
+        "id": "P0",
+        "kind": "phase",
+        "title": "P0 Gate",
+        "parent_id": "OP-M1",
+        "requirement_refs": [],
+        "gates": [],
+        "schedule": {
+          "start": 0,
+          "end": 1
+        }
+      },
+      {
+        "id": "P1",
+        "kind": "phase",
+        "title": "P1 Foundation and contracts",
+        "parent_id": "OP-M1",
+        "requirement_refs": [],
+        "gates": [],
+        "schedule": {
+          "start": 1,
+          "end": 8.5
+        }
+      },
+      {
+        "id": "P2",
+        "kind": "phase",
+        "title": "P2 Shell, registries, tasks, workflows, overview",
+        "parent_id": "OP-M1",
+        "requirement_refs": [],
+        "gates": [],
+        "schedule": {
+          "start": 8.5,
+          "end": 14
+        }
+      },
+      {
+        "id": "P3",
+        "kind": "phase",
+        "title": "P3 Planning and progress",
+        "parent_id": "OP-M1",
+        "requirement_refs": [],
+        "gates": [],
+        "schedule": {
+          "start": 4,
+          "end": 16.5
+        }
+      },
+      {
+        "id": "P4",
+        "kind": "phase",
+        "title": "P4 Timeline and duration",
+        "parent_id": "OP-M1",
+        "requirement_refs": [],
+        "gates": [],
+        "schedule": {
+          "start": 4,
+          "end": 14
+        }
+      },
+      {
+        "id": "P5",
+        "kind": "phase",
+        "title": "P5 Graphs",
+        "parent_id": "OP-M1",
+        "requirement_refs": [],
+        "gates": [],
+        "schedule": {
+          "start": 4,
+          "end": 18
+        }
+      },
+      {
+        "id": "P6",
+        "kind": "phase",
+        "title": "P6 Verification and close-out",
+        "parent_id": "OP-M1",
+        "requirement_refs": [],
+        "gates": [],
+        "schedule": {
+          "start": 17,
+          "end": 20.5
+        }
+      },
+      {
+        "id": "T-00",
+        "kind": "task",
+        "title": "Clear Class A decisions",
+        "parent_id": "P0",
+        "requirement_refs": [
+          "C-DB-02",
+          "NFR-DB-008"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 0,
+          "end": 1
+        },
+        "gates": []
+      },
+      {
+        "id": "T-01",
+        "kind": "task",
+        "title": "Scaffold the Dashboard application",
+        "parent_id": "P1",
+        "requirement_refs": [
+          "C-DB-01",
+          "NFR-DB-001",
+          "NFR-DB-006",
+          "NFR-DB-007"
+        ],
+        "estimate": {
+          "value": 1.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 1,
+          "end": 2.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-02",
+        "kind": "task",
+        "title": "Runtime DTO and GraphDocument models and validators",
+        "parent_id": "P1",
+        "requirement_refs": [
+          "NFR-DB-007",
+          "FR-DB-INT-002",
+          "FR-DB-EXG-001",
+          "FR-DB-CRG-001"
+        ],
+        "estimate": {
+          "value": 1.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 2.5,
+          "end": 4
+        },
+        "gates": []
+      },
+      {
+        "id": "T-03",
+        "kind": "task",
+        "title": "Planning model types and validators",
+        "parent_id": "P1",
+        "requirement_refs": [
+          "FR-DB-PLN-001",
+          "FR-DB-PLN-002",
+          "NFR-DB-007"
+        ],
+        "estimate": {
+          "value": 1.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 2.5,
+          "end": 4
+        },
+        "gates": []
+      },
+      {
+        "id": "T-04",
+        "kind": "task",
+        "title": "Ports, capability flags, and the action seam",
+        "parent_id": "P1",
+        "requirement_refs": [
+          "FR-DB-MOK-002",
+          "FR-DB-INT-004",
+          "FR-DB-ACT-001",
+          "NFR-DB-001"
+        ],
+        "estimate": {
+          "value": 1.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 4,
+          "end": 5.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-05",
+        "kind": "task",
+        "title": "Mock fixtures and mock adapter",
+        "parent_id": "P1",
+        "requirement_refs": [
+          "FR-DB-MOK-001",
+          "FR-DB-MOK-002",
+          "FR-DB-CRG-001",
+          "FR-DB-PLN-002",
+          "NFR-DB-002",
+          "C-DB-03",
+          "C-DB-04"
+        ],
+        "estimate": {
+          "value": 2.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 5.5,
+          "end": 8
+        },
+        "gates": []
+      },
+      {
+        "id": "T-06",
+        "kind": "task",
+        "title": "Runtime HTTP adapter (GET only)",
+        "parent_id": "P1",
+        "requirement_refs": [
+          "FR-DB-INT-001",
+          "FR-DB-INT-002",
+          "FR-DB-INT-004",
+          "NFR-DB-006"
+        ],
+        "estimate": {
+          "value": 2,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 5.5,
+          "end": 7.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-07",
+        "kind": "task",
+        "title": "Refresh and polling",
+        "parent_id": "P1",
+        "requirement_refs": [
+          "FR-DB-INT-003"
+        ],
+        "estimate": {
+          "value": 0.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 8,
+          "end": 8.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-08",
+        "kind": "task",
+        "title": "Shell, navigation, source banner, state views, action slots",
+        "parent_id": "P2",
+        "requirement_refs": [
+          "FR-DB-NAV-001",
+          "FR-DB-NAV-002",
+          "FR-DB-NAV-003",
+          "FR-DB-ACT-001",
+          "NFR-DB-005"
+        ],
+        "estimate": {
+          "value": 2,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 8.5,
+          "end": 10.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-09",
+        "kind": "task",
+        "title": "Registry views (agents, skills, tools)",
+        "parent_id": "P2",
+        "requirement_refs": [
+          "FR-DB-REG-001",
+          "NFR-DB-006"
+        ],
+        "estimate": {
+          "value": 2,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 10.5,
+          "end": 12.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-10",
+        "kind": "task",
+        "title": "Tasks view",
+        "parent_id": "P2",
+        "requirement_refs": [
+          "FR-DB-TSK-001",
+          "NFR-DB-006"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 10.5,
+          "end": 11.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-11",
+        "kind": "task",
+        "title": "Workflows view",
+        "parent_id": "P2",
+        "requirement_refs": [
+          "FR-DB-TSK-002"
+        ],
+        "estimate": {
+          "value": 1.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 11.5,
+          "end": 13
+        },
+        "gates": []
+      },
+      {
+        "id": "T-12",
+        "kind": "task",
+        "title": "Overview",
+        "parent_id": "P2",
+        "requirement_refs": [
+          "FR-DB-TSK-003",
+          "FR-DB-NAV-002"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 13,
+          "end": 14
+        },
+        "gates": []
+      },
+      {
+        "id": "T-13",
+        "kind": "task",
+        "title": "Planning and progress logic (pure)",
+        "parent_id": "P3",
+        "requirement_refs": [
+          "FR-DB-PLN-001",
+          "FR-DB-PLN-002",
+          "FR-DB-PRG-001",
+          "FR-DB-PRG-002",
+          "FR-DB-PRG-003",
+          "NFR-DB-003",
+          "C-DB-03"
+        ],
+        "estimate": {
+          "value": 2.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 4,
+          "end": 6.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-14",
+        "kind": "task",
+        "title": "Evidence resolution",
+        "parent_id": "P3",
+        "requirement_refs": [
+          "FR-DB-PRG-003"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 7.5,
+          "end": 8.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-15",
+        "kind": "task",
+        "title": "Plan source adapter (file)",
+        "parent_id": "P3",
+        "requirement_refs": [
+          "FR-DB-PLN-001",
+          "FR-DB-MOK-002",
+          "FR-DB-INT-004"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 6.5,
+          "end": 7.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-16",
+        "kind": "task",
+        "title": "Progress UI",
+        "parent_id": "P3",
+        "requirement_refs": [
+          "FR-DB-PRG-001",
+          "FR-DB-PRG-002",
+          "FR-DB-PRG-003",
+          "FR-DB-PLN-002",
+          "FR-DB-TSK-003",
+          "NFR-DB-005"
+        ],
+        "estimate": {
+          "value": 2.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 14,
+          "end": 16.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-17",
+        "kind": "task",
+        "title": "Schedule logic (pure)",
+        "parent_id": "P4",
+        "requirement_refs": [
+          "FR-DB-TLN-002",
+          "FR-DB-TLN-003",
+          "NFR-DB-003",
+          "C-DB-03"
+        ],
+        "estimate": {
+          "value": 2,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 4,
+          "end": 6
+        },
+        "gates": []
+      },
+      {
+        "id": "T-18",
+        "kind": "task",
+        "title": "Core execution times as actuals",
+        "parent_id": "P4",
+        "requirement_refs": [
+          "FR-DB-TLN-002",
+          "FR-DB-PLN-002"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 7.5,
+          "end": 8.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-19",
+        "kind": "task",
+        "title": "Gantt timeline UI",
+        "parent_id": "P4",
+        "requirement_refs": [
+          "FR-DB-TLN-001",
+          "FR-DB-TLN-002",
+          "FR-DB-TLN-003",
+          "NFR-DB-005"
+        ],
+        "estimate": {
+          "value": 3.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "low"
+        },
+        "schedule": {
+          "start": 10.5,
+          "end": 14
+        },
+        "gates": []
+      },
+      {
+        "id": "T-20",
+        "kind": "task",
+        "title": "graph-core: validation and layout (pure)",
+        "parent_id": "P5",
+        "requirement_refs": [
+          "FR-DB-EXG-002",
+          "FR-DB-EXG-004",
+          "FR-DB-CRG-001",
+          "FR-DB-CRG-003",
+          "NFR-DB-003"
+        ],
+        "estimate": {
+          "value": 2.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 4,
+          "end": 6.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-21",
+        "kind": "task",
+        "title": "graph-core: GraphCanvas and text alternative",
+        "parent_id": "P5",
+        "requirement_refs": [
+          "FR-DB-EXG-002",
+          "FR-DB-CRG-001",
+          "NFR-DB-005",
+          "NFR-DB-006"
+        ],
+        "estimate": {
+          "value": 2.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "low"
+        },
+        "schedule": {
+          "start": 10.5,
+          "end": 13
+        },
+        "gates": []
+      },
+      {
+        "id": "T-22",
+        "kind": "task",
+        "title": "View 1: Execution Dependency Graph module",
+        "parent_id": "P5",
+        "requirement_refs": [
+          "FR-DB-EXG-001",
+          "FR-DB-EXG-002",
+          "FR-DB-EXG-003",
+          "FR-DB-TSK-002",
+          "FR-DB-NAV-003",
+          "NFR-DB-005",
+          "NFR-DB-006"
+        ],
+        "estimate": {
+          "value": 4,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "low"
+        },
+        "schedule": {
+          "start": 13,
+          "end": 17
+        },
+        "gates": []
+      },
+      {
+        "id": "T-23",
+        "kind": "task",
+        "title": "View 2: Creative Flow Graph module",
+        "parent_id": "P5",
+        "requirement_refs": [
+          "FR-DB-CRG-001",
+          "FR-DB-CRG-002",
+          "FR-DB-CRG-003",
+          "FR-DB-NAV-002"
+        ],
+        "estimate": {
+          "value": 3,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 13,
+          "end": 16
+        },
+        "gates": []
+      },
+      {
+        "id": "T-24",
+        "kind": "task",
+        "title": "Genericity and distinctness checks",
+        "parent_id": "P5",
+        "requirement_refs": [
+          "FR-DB-CRG-001",
+          "FR-DB-EXG-001"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 17,
+          "end": 18
+        },
+        "gates": []
+      },
+      {
+        "id": "T-25",
+        "kind": "task",
+        "title": "Boundary, read-only, and seam checks",
+        "parent_id": "P6",
+        "requirement_refs": [
+          "NFR-DB-001",
+          "FR-DB-INT-001",
+          "FR-DB-ACT-001",
+          "FR-DB-MOK-001"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 17,
+          "end": 18
+        },
+        "gates": []
+      },
+      {
+        "id": "T-26",
+        "kind": "task",
+        "title": "Mock and runtime swap, capability check",
+        "parent_id": "P6",
+        "requirement_refs": [
+          "FR-DB-MOK-002",
+          "FR-DB-INT-004",
+          "FR-DB-NAV-003",
+          "NFR-DB-002"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 18,
+          "end": 19
+        },
+        "gates": []
+      },
+      {
+        "id": "T-27",
+        "kind": "task",
+        "title": "Accessibility and output-safety pass",
+        "parent_id": "P6",
+        "requirement_refs": [
+          "NFR-DB-005",
+          "NFR-DB-006"
+        ],
+        "estimate": {
+          "value": 1.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 17,
+          "end": 18.5
+        },
+        "gates": []
+      },
+      {
+        "id": "T-28",
+        "kind": "task",
+        "title": "Performance measurement",
+        "parent_id": "P6",
+        "requirement_refs": [
+          "NFR-DB-004"
+        ],
+        "estimate": {
+          "value": 1,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "high"
+        },
+        "schedule": {
+          "start": 17,
+          "end": 18
+        },
+        "gates": []
+      },
+      {
+        "id": "T-29",
+        "kind": "task",
+        "title": "Traceability, gap report, and close-out",
+        "parent_id": "P6",
+        "requirement_refs": [
+          "NFR-DB-008",
+          "NFR-DB-007",
+          "C-DB-02"
+        ],
+        "estimate": {
+          "value": 1.5,
+          "unit": "working_day",
+          "basis": "proposed",
+          "confidence": "medium"
+        },
+        "schedule": {
+          "start": 19,
+          "end": 20.5
+        },
+        "gates": []
+      },
+      {
+        "id": "MS-1",
+        "kind": "milestone",
+        "title": "MS-1 Mock-backed shell and registries",
+        "parent_id": "P2",
+        "requirement_refs": [],
+        "target": 14,
+        "gates": [
+          "T-09",
+          "T-10",
+          "T-11",
+          "T-12"
+        ]
+      },
+      {
+        "id": "MS-2",
+        "kind": "milestone",
+        "title": "MS-2 Planning, timeline, and both graphs",
+        "parent_id": "P5",
+        "requirement_refs": [],
+        "target": 17,
+        "gates": [
+          "T-16",
+          "T-19",
+          "T-22",
+          "T-23"
+        ]
+      },
+      {
+        "id": "MS-3",
+        "kind": "milestone",
+        "title": "MS-3 M1 close-out",
+        "parent_id": "P6",
+        "requirement_refs": [],
+        "target": 20.5,
+        "gates": [
+          "T-29"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "DEP-T-00-T-01",
+        "from_id": "T-00",
+        "to_id": "T-01",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-01-T-02",
+        "from_id": "T-01",
+        "to_id": "T-02",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-01-T-03",
+        "from_id": "T-01",
+        "to_id": "T-03",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-02-T-04",
+        "from_id": "T-02",
+        "to_id": "T-04",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-03-T-04",
+        "from_id": "T-03",
+        "to_id": "T-04",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-04-T-05",
+        "from_id": "T-04",
+        "to_id": "T-05",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-04-T-06",
+        "from_id": "T-04",
+        "to_id": "T-06",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-05-T-07",
+        "from_id": "T-05",
+        "to_id": "T-07",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-06-T-07",
+        "from_id": "T-06",
+        "to_id": "T-07",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-07-T-08",
+        "from_id": "T-07",
+        "to_id": "T-08",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-08-T-09",
+        "from_id": "T-08",
+        "to_id": "T-09",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-08-T-10",
+        "from_id": "T-08",
+        "to_id": "T-10",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-10-T-11",
+        "from_id": "T-10",
+        "to_id": "T-11",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-09-T-12",
+        "from_id": "T-09",
+        "to_id": "T-12",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-11-T-12",
+        "from_id": "T-11",
+        "to_id": "T-12",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-03-T-13",
+        "from_id": "T-03",
+        "to_id": "T-13",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-06-T-14",
+        "from_id": "T-06",
+        "to_id": "T-14",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-13-T-14",
+        "from_id": "T-13",
+        "to_id": "T-14",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-13-T-15",
+        "from_id": "T-13",
+        "to_id": "T-15",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-08-T-16",
+        "from_id": "T-08",
+        "to_id": "T-16",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-12-T-16",
+        "from_id": "T-12",
+        "to_id": "T-16",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-14-T-16",
+        "from_id": "T-14",
+        "to_id": "T-16",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-15-T-16",
+        "from_id": "T-15",
+        "to_id": "T-16",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-03-T-17",
+        "from_id": "T-03",
+        "to_id": "T-17",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-06-T-18",
+        "from_id": "T-06",
+        "to_id": "T-18",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-17-T-18",
+        "from_id": "T-17",
+        "to_id": "T-18",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-08-T-19",
+        "from_id": "T-08",
+        "to_id": "T-19",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-17-T-19",
+        "from_id": "T-17",
+        "to_id": "T-19",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-18-T-19",
+        "from_id": "T-18",
+        "to_id": "T-19",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-02-T-20",
+        "from_id": "T-02",
+        "to_id": "T-20",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-08-T-21",
+        "from_id": "T-08",
+        "to_id": "T-21",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-20-T-21",
+        "from_id": "T-20",
+        "to_id": "T-21",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-06-T-22",
+        "from_id": "T-06",
+        "to_id": "T-22",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-11-T-22",
+        "from_id": "T-11",
+        "to_id": "T-22",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-21-T-22",
+        "from_id": "T-21",
+        "to_id": "T-22",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-05-T-23",
+        "from_id": "T-05",
+        "to_id": "T-23",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-21-T-23",
+        "from_id": "T-21",
+        "to_id": "T-23",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-22-T-24",
+        "from_id": "T-22",
+        "to_id": "T-24",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-23-T-24",
+        "from_id": "T-23",
+        "to_id": "T-24",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-16-T-25",
+        "from_id": "T-16",
+        "to_id": "T-25",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-19-T-25",
+        "from_id": "T-19",
+        "to_id": "T-25",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-22-T-25",
+        "from_id": "T-22",
+        "to_id": "T-25",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-23-T-25",
+        "from_id": "T-23",
+        "to_id": "T-25",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-25-T-26",
+        "from_id": "T-25",
+        "to_id": "T-26",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-16-T-27",
+        "from_id": "T-16",
+        "to_id": "T-27",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-19-T-27",
+        "from_id": "T-19",
+        "to_id": "T-27",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-22-T-27",
+        "from_id": "T-22",
+        "to_id": "T-27",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-23-T-27",
+        "from_id": "T-23",
+        "to_id": "T-27",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-19-T-28",
+        "from_id": "T-19",
+        "to_id": "T-28",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-22-T-28",
+        "from_id": "T-22",
+        "to_id": "T-28",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-24-T-29",
+        "from_id": "T-24",
+        "to_id": "T-29",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-26-T-29",
+        "from_id": "T-26",
+        "to_id": "T-29",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-27-T-29",
+        "from_id": "T-27",
+        "to_id": "T-29",
+        "type": "finish_to_start"
+      },
+      {
+        "id": "DEP-T-28-T-29",
+        "from_id": "T-28",
+        "to_id": "T-29",
+        "type": "finish_to_start"
+      }
+    ]
+  },
+  "progress": []
+}

@@ -1,0 +1,117 @@
+{
+  "skills": {
+    "agent-reach": {
+      "commit": "8d9ecc1f5521fe7d223cde782aaa4005695e2671",
+      "computedHash": "871e4c85834be6bbfccd9e71a4c9c61b308cd33dca7fa7ad58022cd387d600b6",
+      "skillPath": "agent_reach/skill/SKILL.md",
+      "source": "Panniantong/Agent-Reach",
+      "sourceType": "github"
+    },
+    "caveman": {
+      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "domain-modeling": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "computedHash": "0309daaa3e5520b6a1d9c8496bb20284c478748148910730294311ee5690e364",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "egm-bootstrap": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "9d4865673f554dd891f41b068a2ce9a870de3e04f547ab9fbfc027966d9b4044",
+      "skillPath": "skills/egm-bootstrap/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "egm-brainstorm": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "56dd900ef76ce26e0f3885aea095f9ec9ce22f8abebd0e2f366337d01260a227",
+      "skillPath": "skills/egm-brainstorm/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "egm-draft": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "d99c051dbdfcfaca4edeba97966ace901277d83dfe92c25d688936861166dfeb",
+      "skillPath": "skills/egm-draft/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "egm-drift-report": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "399bb3d08cb975a183f0973480d395ab8658bee8103918ea95b89d38aa80e39d",
+      "skillPath": "skills/egm-drift-report/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "egm-lite": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "df58bc38e3f0e49720880ffbfb6f75abf874563e1b3b93dbccdc245fd06ae6cc",
+      "skillPath": "skills/egm-lite/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "egm-resolve": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "1691c950d1228981bf3af84f55376421b9e971b716b6652f8a87c466dd431f99",
+      "skillPath": "skills/egm-resolve/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "egm-review": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "c0bfd40ab6ffa0bd050774e7aa33ed9014724b6c3aec8005fc9b7c3f73443fd4",
+      "skillPath": "skills/egm-review/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "egm-review-loop": {
+      "commit": "d35a61db814c81aa8714aee0087464867e1b9981",
+      "computedHash": "85e85e1e6368fbc84b672015a36fc9527a714ed6f02e89bcfc043cd4ca435dfe",
+      "skillPath": "skills/egm-review-loop/SKILL.md",
+      "source": "google/elephant-goldfish-model",
+      "sourceType": "github"
+    },
+    "grill-with-docs": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "computedHash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "computedHash": "2ec305e94fd9cc7fb73af2d068c70ab9afe7f9a90d5a0dfb982b00a8f8f350a3",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "ponytail": {
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    },
+    "show-me": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "computedHash": "0904362ca0f13fc69d88822bb1e7a72f27fd80b992b57ef89ef8a12c3fecce35",
+      "skillPath": "plugins/show-me/skills/show-me/SKILL.md",
+      "source": "humanlayer/skills",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "8091f22aaf303843caf45528541f746b4767e3de",
+      "computedHash": "304629915f4c8a94e67a467c3b4d2bfe25d092de900a08441aacf0737b7db604",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "heydamir/unslop",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
