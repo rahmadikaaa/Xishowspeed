@@ -1,0 +1,4 @@
+import { getRuntime } from "@/infra/runtime";
+
+export const dynamic = "force-dynamic";
+export const POST = (req: Request) => getRuntime().authHandlers.login(req);

@@ -21,3 +21,19 @@ Thumbs.db
 *.db
 *.sqlite
 *.sqlite3
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+# Large media & video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+# Local secrets
+secrets.json
+*.secret.json
+# External cloned video-skills repos (configs live in .agent/)
+video-skills/

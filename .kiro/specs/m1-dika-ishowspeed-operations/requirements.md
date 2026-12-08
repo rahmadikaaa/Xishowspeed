@@ -336,12 +336,12 @@ The MVP is accepted when the following passes on a fresh database, through the U
 | OQ-02 | **Final debut duration.** The source says concept 2 to 2.5 minutes, and Panji was told about 3 minutes. The canon says 2 to 3 and not locked. | Stored as an open canon item. The system does not pick a value. |
 | OQ-03 | Is Panji's role confirmed, and which role? Who else is available? | Proposed (C-17). |
 | OQ-04 | May a trusted contributor approve routine reply drafts, or does the owner approve every one? | Owner only. |
-| OQ-05 | UI language: Indonesian, English, or both? | Indonesian (A-06). |
+| OQ-05 | UI language: Indonesian, English, or both? | **Answered 2026-12-06 by Dika, via user prompt in the Kiro session: Indonesian UI labels** (A-06). |
 | OQ-06 | Will anyone besides Dika use it, and from which devices? Remote access needs HTTPS and a hosting decision. | One machine, localhost. |
 | OQ-07 | Formulas for share rate and comment rate (denominator). | A-08. |
 | OQ-08 | Does Dika want the app to become the decision store for the planned Project Context & Decision Assistant agent (Increment 6 in `agent/07`)? | Not decided. Decision table is designed to allow it. |
 | OQ-09 | Which platform metrics can Dika actually export or read for each account? | Every metric optional. |
-| OQ-10 | Location: `apps/ops` in this repository, or a separate repository? | `apps/ops` (D-01). |
+| OQ-10 | Location: `apps/ops` in this repository, or a separate repository? | **Answered 2026-12-06 by Dika, via user prompt in the Kiro session: this repository, `apps/ops`** (D-01). |
 | OQ-11 | Which person records the debut canon changes that come from Dika's chat decisions? Does the owner enter them, or may a contributor draft them? | Contributor drafts a change request, owner approves. |
-| OQ-12 | Panji's role: "Creative & Production Lead" ([ES] 5) or "Recording support" only (`knowledge/06`)? Which document is the later decision? | `recording_support`, `proposed` (A-07). |
+| OQ-12 | Panji's role: "Creative & Production Lead" ([ES] 5) or "Recording support" only (`knowledge/06`)? Which document is the later decision? | **Answered 2026-12-06 by Dika, via user prompt in the Kiro session: `recording_support`, status `proposed`, not Creative & Production Lead** (A-07). |
 | OQ-13 | Baseline week: first week of any publishing (A-11) or first week after the debut? | A-11. |

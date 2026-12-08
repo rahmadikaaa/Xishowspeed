@@ -1,12 +1,13 @@
 # Decisions: DIKA × ISHOWSPEED Operations
 
-**Status of every decision below: PROPOSED by the architect.** Dika has not approved any of them. They were made to keep the specification moving, and each can be overridden. Decisions inherited from the project documents are in `requirements.md` §4 (C-01 to C-18) and are not repeated here.
+**Status of every decision below: PROPOSED by the architect, except D-01, D-02, and D-17, which Dika accepted on 2026-12-06 (T-00).** Dika has not approved the others. They were made to keep the specification moving, and each can be overridden. Decisions inherited from the project documents are in `requirements.md` §4 (C-01 to C-18) and are not repeated here.
 
 **Format:** ID, decision, rationale, trade-offs, consequence, and the question or task that depends on it. "Class A" means it blocks the start of implementation and is confirmed in task T-00.
 
 ## 1. Technology and structure
 
 ### D-01 (Class A). Separate app `apps/ops`, outside the Core and the Dashboard
+- **Status:** Accepted. Answered by Dika (owner), via user prompt in the Kiro session, 2026-12-06 ("accept all defaults").
 - **Decision:** Build the module as `apps/ops` in this repository. It imports nothing from the Core or the Dashboard and talks to them through no code.
 - **Rationale:** The Core does not exist, so there is nothing to build on. The Dashboard is read-only and holds no business logic (ADR-0002). This module needs writes, workflow rules, and its own data. Harness guardrail 10 says capability modules live outside the Core and integrate through stable contracts.
 - **Alternatives:** (a) Extend the Dashboard: breaks its read-only M1 scope. (b) Wait for the Core: blocks all progress, against the owner's Agile direction. (c) A separate repository: more overhead for one owner, and cross-references to the docs break.
@@ -14,6 +15,7 @@
 - **Open:** OQ-10 (repository location).
 
 ### D-02 (Class A). Next.js + TypeScript (strict) + Tailwind, one process
+- **Status:** Accepted. Answered by Dika (owner), via user prompt in the Kiro session, 2026-12-06 ("accept all defaults"). Includes `better-sqlite3` (D-03) as the stack named in the T-00 confirmation.
 - **Decision:** One full-stack Next.js App Router application: UI pages, route handlers for `/api/v1`, services in the same process.
 - **Rationale:** Reuses the stack, tooling, and Node pin already used by the Dashboard (Next.js, TypeScript, Tailwind, npm, Node >= 20.9, Vitest, ESLint). One process, one language, no CORS, no extra service.
 - **Alternatives:** Python FastAPI plus a separate frontend (matches the planned Core but doubles the moving parts and the languages for a single-user tool). A plain Node HTTP server with static pages (less to install, but loses routing, forms, and the Dashboard's tooling).
@@ -97,6 +99,7 @@
 ## 3. Security and operations
 
 ### D-17 (Class A). Local credentials, three system roles, bound to localhost
+- **Status:** Accepted. Answered by Dika (owner), via user prompt in the Kiro session, 2026-12-06 ("accept all defaults"). Roles: owner, contributor, viewer.
 - **Decision:** Username and password login (scrypt), cookie sessions stored in SQLite, roles `owner`, `contributor`, `viewer`. One owner. Server binds to 127.0.0.1. No default password. Remote access is out of scope.
 - **Rationale:** The requirement lists users, roles, and access control, and the app holds personal comments. The Harness's "no login" decision (D9) fits a single-operator Core, not a multi-person project tool. Node's built-in `crypto.scrypt` needs no dependency.
 - **Alternatives:** An external identity provider (infrastructure, not needed). No login (violates the requirement and the "owner approves" model, because identity matters).
@@ -150,14 +153,14 @@
 | OQ-02 | Final debut duration | Before final edit (not a build blocker) | Open canon item |
 | OQ-03 | Panji's confirmed role | Before assigning him tasks | `proposed` |
 | OQ-04 | Delegated approval of routine replies | Before T-27 | Owner only |
-| OQ-05 | UI language | Before T-13 | Indonesian |
+| OQ-05 | UI language | **Answered 2026-12-06 by Dika, via user prompt in the Kiro session: Indonesian UI labels.** | Indonesian |
 | OQ-06 | Who else uses it, and remote access | Before sharing beyond one machine | One machine |
 | OQ-07 | Rate formulas | Before T-32 | Views as denominator |
 | OQ-08 | App as decision store for the future agent | When agent Increment 6 starts | Not decided |
 | OQ-09 | Which metrics Dika can read per platform | Before T-31 | All optional |
-| OQ-10 | Repository location (`apps/ops` or separate) | T-00 | `apps/ops` |
+| OQ-10 | Repository location (`apps/ops` or separate) | **Answered 2026-12-06 by Dika, via user prompt in the Kiro session: code lives in this repository (`apps/ops`).** | `apps/ops` |
 | OQ-11 | Who drafts canon changes from chat decisions | T-06 | Contributor drafts, owner approves |
-| OQ-12 | Panji's role: strategy says "Creative & Production Lead", `knowledge/06` says "Recording support" only | Before assigning Panji tasks | `recording_support`, `proposed` |
+| OQ-12 | Panji's role: strategy says "Creative & Production Lead", `knowledge/06` says "Recording support" only | **Answered 2026-12-06 by Dika, via user prompt in the Kiro session: role stays `recording_support`, status `proposed` (not Creative & Production Lead).** | `recording_support`, `proposed` |
 | OQ-13 | Baseline week: first week of any publishing, or first week after the debut | Before T-31 | First week of any publishing (A-11) |
 
 ## 7. Decisions explicitly not taken
@@ -167,3 +170,13 @@
 - No hosting, domain, or remote access plan.
 - No analytics charts, no scheduling or reminder engine, no notifications.
 - No publishing to platforms, in any phase of this spec (D-18). A later phase would need its own spec and owner approval.
+
+## Implementation notes
+
+- **T-01/T-02 layout:** Next.js owns src/app for routes, so application services go in src/services (not src/app as design §2.4 says).
+- **T-02 dependencies (D-03):** etter-sqlite3 (+ @types/better-sqlite3) for the database. 	sx (dev) runs the TypeScript migrate script (
+pm run migrate) without a second build step. Migration SQL lives in src/infra/db/migrations/ and is read from disk by the runner, which is used only by scripts and tests; route handlers read only PRAGMA user_version.
+
+- **T-08 to T-11:** one migration, `004_production.sql`, holds creative items, tasks (with `task_dependency`), assets, and the append-only `review_event` history. Approved creative text is locked by a trigger; locked-item errors reuse `LOCKED_CANON_ITEM`. Editing approved content moves it back to `review` (event `reopened`).
+- **T-12:** Gantt is CSS bars from `domain/task.ts#buildTimeline` (D-07, no chart library). UI strings are in `src/i18n/id.ts`.
+- **T-13:** `npm run seed` (`src/infra/db/seed.ts`) is idempotent and never touches CI-0001 (created by migration 003). Dika gets a confirmed `project_owner` role so tasks can be assigned to him (D-11). Panji stays `proposed`. No assets were seeded: the sources name no asset files.

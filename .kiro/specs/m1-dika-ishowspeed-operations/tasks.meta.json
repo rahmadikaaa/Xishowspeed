@@ -1,112 +1,398 @@
 {
-    "pbtResults":  {
-
-                   },
-    "executionHistory":  {
-                             "**T-00 Confirm Class A decisions**":  [
-
-                                                                    ],
-                             "**T-01 Scaffold the ops application**":  [
-
-                                                                       ],
-                             "**T-02 Database layer and migration 001**":  [
-
-                                                                           ],
-                             "**T-03 Authentication, sessions, and permission policy**":  [
-
-                                                                                          ],
-                             "**T-04 API foundation and audit service**":  [
-
-                                                                           ],
-                             "**T-05 Team, project roles, and role assignments**":  [
-
-                                                                                    ],
-                             "**T-06 Workspace foundation: project, canon, guardrails, lint rules, drift**":  [
-
-                                                                                                              ],
-                             "**T-07 Decision log**":  [
-
-                                                       ],
-                             "**T-08 Claim register**":  [
-
-                                                         ],
-                             "**T-09 Content domain module (pure logic)**":  [
-
-                                                                             ],
-                             "**T-10 Content items, checks, and approval (migration 003)**":  [
-
-                                                                                              ],
-                             "**T-11 Asset registry**":  [
-
-                                                         ],
-                             "**T-12 Tasks and production steps**":  [
-
-                                                                     ],
-                             "**T-13 UI shell, Indonesian catalog, and login**":  [
-
-                                                                                  ],
-                             "**T-14 UI: command center, canon, decisions, claims, team**":  [
-
-                                                                                             ],
-                             "**T-15 UI: content board and detail, tasks, assets**":  [
-
-                                                                                      ],
-                             "**T-16 Seed data and bootstrap**":  [
-
-                                                                  ],
-                             "**T-17 Phase 1 integration tests**":  [
-
-                                                                    ],
-                             "**T-18 Publications: domain, migration 004, and API**":  [
-
-                                                                                       ],
-                             "**T-19 Cadence targets and accounts**":  [
-
-                                                                       ],
-                             "**T-20 Calendar, repurposing, and overdue**":  [
-
-                                                                             ],
-                             "**T-21 30-day roadmap template import**":  [
-
-                                                                         ],
-                             "**T-22 UI: calendar, publications, settings**":  [
-
-                                                                               ],
-                             "**T-23 Export and backup**":  [
-
-                                                            ],
-                             "**T-24 Security and access-control test pass**":  [
-
-                                                                                ],
-                             "**T-25 MVP acceptance and run guide**":  [
-
-                                                                       ],
-                             "**T-26 Interactions and escalation (migration 005)**":  [
-
-                                                                                      ],
-                             "**T-27 Reply drafts**":  [
-
-                                                       ],
-                             "**T-28 Reuse permissions and outreach**":  [
-
-                                                                         ],
-                             "**T-29 UI: community**":  [
-
-                                                        ],
-                             "**T-30 Phase 3 tests**":  [
-
-                                                        ],
-                             "**T-31 Metrics, baseline, and KPI targets (migration 006)**":  [
-
-                                                                                             ],
-                             "**T-32 KPI calculation and weekly report**":  [
-
-                                                                            ],
-                             "**T-33 UI: analytics**":  [
-
-                                                        ],
-                             "**T-34 Phase 4 tests and close-out**":  [
-
-                                                                      ]
-                         }
+  "pbtResults": {},
+  "executionHistory": {
+    "**T-00 Confirm Class A decisions**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549475905
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549521913
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549569648
+      }
+    ],
+    "**T-01 Scaffold the ops application**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549476195
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549573330
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549875624
+      }
+    ],
+    "**T-02 Database layer and migration 001**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549476413
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549880153
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550035121
+      }
+    ],
+    "**T-03 Authentication, sessions, and permission policy**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549476569
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550039552
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550389069
+      }
+    ],
+    "**T-04 API foundation and audit service**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549476836
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550392462
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550636550
+      }
+    ],
+    "**T-05 Team, project roles, and role assignments**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549477077
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550640089
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550937744
+      }
+    ],
+    "**T-06 Workspace foundation: project, canon, guardrails, lint rules, drift**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549477268
+      },
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796550941176
+      }
+    ],
+    "**T-07 Decision log**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549477501
+      }
+    ],
+    "**T-08 Claim register**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549477715
+      }
+    ],
+    "**T-09 Content domain module (pure logic)**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549478012
+      }
+    ],
+    "**T-10 Content items, checks, and approval (migration 003)**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549478393
+      }
+    ],
+    "**T-11 Asset registry**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549478746
+      }
+    ],
+    "**T-12 Tasks and production steps**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549479433
+      }
+    ],
+    "**T-13 UI shell, Indonesian catalog, and login**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549479898
+      }
+    ],
+    "**T-14 UI: command center, canon, decisions, claims, team**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549480415
+      }
+    ],
+    "**T-15 UI: content board and detail, tasks, assets**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549480701
+      }
+    ],
+    "**T-16 Seed data and bootstrap**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549480895
+      }
+    ],
+    "**T-17 Phase 1 integration tests**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549481161
+      }
+    ],
+    "**T-18 Publications: domain, migration 004, and API**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549481418
+      }
+    ],
+    "**T-19 Cadence targets and accounts**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549481651
+      }
+    ],
+    "**T-20 Calendar, repurposing, and overdue**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549481784
+      }
+    ],
+    "**T-21 30-day roadmap template import**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549481900
+      }
+    ],
+    "**T-22 UI: calendar, publications, settings**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549482018
+      }
+    ],
+    "**T-23 Export and backup**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549482154
+      }
+    ],
+    "**T-24 Security and access-control test pass**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549482270
+      }
+    ],
+    "**T-25 MVP acceptance and run guide**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549482546
+      }
+    ],
+    "**T-26 Interactions and escalation (migration 005)**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549482763
+      }
+    ],
+    "**T-27 Reply drafts**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549482999
+      }
+    ],
+    "**T-28 Reuse permissions and outreach**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549483224
+      }
+    ],
+    "**T-29 UI: community**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549483431
+      }
+    ],
+    "**T-30 Phase 3 tests**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549483612
+      }
+    ],
+    "**T-31 Metrics, baseline, and KPI targets (migration 006)**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549483768
+      }
+    ],
+    "**T-32 KPI calculation and weekly report**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549483917
+      }
+    ],
+    "**T-33 UI: analytics**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549484093
+      }
+    ],
+    "**T-34 Phase 4 tests and close-out**": [
+      {
+        "executionId": "f4697bfd-e936-47c4-bd73-02757815567e",
+        "chatSessionId": "sess_7a55071d-6d76-4420-89ae-64f65d0be1e1",
+        "timestamp": 1796549484200
+      }
+    ],
+    "**T-06 Minimal Project Workspace**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551810137
+      },
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551824521
+      },
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796552125853
+      }
+    ],
+    "**T-07 Video Content Workspace**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551810450
+      },
+      {
+        "executionId": "219b8276-ea90-4b48-923b-27968a6d0b97",
+        "chatSessionId": "sess_86b54ae9-ef96-4052-b225-cecc7f3d059d",
+        "timestamp": 1796552210613
+      },
+      {
+        "executionId": "219b8276-ea90-4b48-923b-27968a6d0b97",
+        "chatSessionId": "sess_86b54ae9-ef96-4052-b225-cecc7f3d059d",
+        "timestamp": 1796552518833
+      }
+    ],
+    "**T-08 Creative Workspace**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551811684
+      }
+    ],
+    "**T-09 Production Task Management**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551812830
+      }
+    ],
+    "**T-10 Asset Registry**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551813998
+      }
+    ],
+    "**T-11 Review and Approval**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551814414
+      }
+    ],
+    "**T-12 CMS User Interface**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551815657
+      }
+    ],
+    "**T-13 Seed Data and First Video Bootstrap**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551817014
+      }
+    ],
+    "**T-14 MVP Integration and Acceptance**": [
+      {
+        "executionId": "2d354894-57c8-4165-94f5-8177468e8089",
+        "chatSessionId": "sess_70c2dc91-6b41-4e59-999f-1dc933d550dc",
+        "timestamp": 1796551818296
+      }
+    ]
+  }
 }
